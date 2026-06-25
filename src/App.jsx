@@ -14,7 +14,7 @@ import './App.css'
 
   return (
     <>
-      <Home name="Vijay" age="22" />
+      <h1>HUNTING BEGINS</h1>
        <Navbar/>
     </>
       
